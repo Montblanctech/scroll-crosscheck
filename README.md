@@ -88,3 +88,7 @@ Known limits: it needs a seed on a papyrus face, small moves of the seed can cha
 ## Licence
 
 MIT. AI assistance was used in writing the code.
+
+## Also here
+
+`facecheck/`: is a reader mark on our page, or on the sheet across the gap? A test on known letters in three scrolls. See `facecheck/README.md`.
